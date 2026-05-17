@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数字艺术拍卖与展览平台</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div id="app">
+        <header class="header">
+            <div class="logo">🎨 ArtAuction</div>
+            <nav class="nav">
+                <a href="#" data-page="home" class="nav-link active">首页</a>
+                <a href="#" data-page="artworks" class="nav-link">作品</a>
+                <a href="#" data-page="artists" class="nav-link">艺术家</a>
+                <a href="#" data-page="exhibitions" class="nav-link">展览</a>
+                <a href="#" data-page="auctions" class="nav-link">拍卖</a>
+            </nav>
+            <div class="auth-area" id="authArea">
+                <button id="loginBtn" class="btn btn-outline">登录</button>
+                <button id="registerBtn" class="btn btn-primary">注册</button>
+            </div>
+            <div class="user-menu" id="userMenu" style="display:none;">
+                <span id="userInfo" class="user-info"></span>
+                <div class="dropdown">
+                    <button id="userDropdownBtn" class="btn btn-outline">菜单 ▼</button>
+                    <div id="dropdownMenu" class="dropdown-menu">
+                        <a href="#" data-page="profile">个人中心</a>
+                        <a href="#" data-page="my-collections">我的收藏</a>
+                        <a href="#" data-page="my-certificates">我的证书</a>
+                        <a href="#" data-page="create-artwork">上传作品</a>
+                        <a href="#" data-page="create-exhibition">创建展览</a>
+                        <a href="#" id="logoutBtn">退出登录</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div id="pageContainer"></div>
+        </main>
+
+        <div id="modalContainer"></div>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

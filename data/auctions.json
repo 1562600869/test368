@@ -1,0 +1,37 @@
+[
+  {
+    "id": "370b891c-339e-42",
+    "artwork_id": "",
+    "start_price": 0.0,
+    "min_increment": 10.0,
+    "end_time": 1779092520,
+    "current_price": 0.0,
+    "highest_bidder_id": null,
+    "bids": [],
+    "status": "active",
+    "created_at": 1779006120
+  },
+  {
+    "id": "82f462b1-524b-48",
+    "artwork_id": "51b2bedb-fa45-4b",
+    "start_price": 100.0,
+    "min_increment": 50.0,
+    "end_time": 1779009910,
+    "current_price": 200.0,
+    "highest_bidder_id": "e39b2033-1a95-46",
+    "bids": [
+      {
+        "user_id": "e39b2033-1a95-46",
+        "amount": 150.0,
+        "timestamp": 1779006333
+      },
+      {
+        "user_id": "e39b2033-1a95-46",
+        "amount": 200.0,
+        "timestamp": 1779006333
+      }
+    ],
+    "status": "active",
+    "created_at": 1779006310
+  }
+]

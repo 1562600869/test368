@@ -1,0 +1,12 @@
+[
+  {
+    "id": "e7a45ffe-2f78-4b",
+    "artwork_id": "d28a83c6-2b5a-43",
+    "buyer_id": "e39b2033-1a95-46",
+    "seller_id": "6f15e6ca-baf4-42",
+    "price": 500.0,
+    "transaction_hash": "03aaf5a6c47139c88a1dee76bb0a1de9af335211e5032d269b073cc0c5283f9f",
+    "type": "purchase",
+    "created_at": 1779006114
+  }
+]

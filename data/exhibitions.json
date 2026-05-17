@@ -1,0 +1,25 @@
+[
+  {
+    "id": "d5945128-83eb-4a",
+    "title": "测试展览",
+    "curator_statement": "这是一个测试展览",
+    "artwork_ids": [
+      "51b2bedb-fa45-4b",
+      "94e23e21-4a36-4a"
+    ],
+    "artwork_orders": [
+      {
+        "artwork_id": "51b2bedb-fa45-4b",
+        "display_order": 0
+      },
+      {
+        "artwork_id": "94e23e21-4a36-4a",
+        "display_order": 1
+      }
+    ],
+    "start_date": "2024-01-01",
+    "end_date": "2024-12-31",
+    "curator_id": "6f15e6ca-baf4-42",
+    "created_at": 1779006378
+  }
+]

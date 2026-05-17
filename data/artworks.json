@@ -1,0 +1,51 @@
+[
+  {
+    "id": "d28a83c6-2b5a-43",
+    "title": "作品1",
+    "description": "测试作品1",
+    "tags": [
+      "抽象",
+      "现代"
+    ],
+    "creation_date": "2024-01-15",
+    "image_url": "https://picsum.photos/seed/art1/400/300",
+    "pricing_mode": "fixed",
+    "price": 500.0,
+    "artist_id": "6f15e6ca-baf4-42",
+    "created_at": 1779006055,
+    "status": "sold",
+    "owner_id": "e39b2033-1a95-46"
+  },
+  {
+    "id": "51b2bedb-fa45-4b",
+    "title": "作品2",
+    "description": "测试作品2",
+    "tags": [
+      "印象派",
+      "风景"
+    ],
+    "creation_date": "2024-02-20",
+    "image_url": "https://picsum.photos/seed/art2/400/300",
+    "pricing_mode": "fixed",
+    "price": 800.0,
+    "artist_id": "6f15e6ca-baf4-42",
+    "created_at": 1779006102,
+    "status": "available"
+  },
+  {
+    "id": "94e23e21-4a36-4a",
+    "title": "作品3",
+    "description": "测试作品3",
+    "tags": [
+      "抽象",
+      "现代"
+    ],
+    "creation_date": "2024-03-10",
+    "image_url": "https://picsum.photos/seed/art3/400/300",
+    "pricing_mode": "fixed",
+    "price": 1200.0,
+    "artist_id": "6f15e6ca-baf4-42",
+    "created_at": 1779006102,
+    "status": "available"
+  }
+]
